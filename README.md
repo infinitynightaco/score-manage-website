@@ -3,6 +3,8 @@ A Python Flask weighted grade management system
 八科加權成績管理系統
 Eight Subject Weighted Grade Manager
 
+網址:https://score-manage-website.onrender.com/
+
 專案介紹
 這是一個使用 Python Flask 開發的網頁成績管理系統。
 
@@ -55,3 +57,4 @@ Version 1.0：完成八科加權計算、統計卡片、成績分布圖及響應
 個人化學習建議
 歷次成績紀錄
 本專案為個人 Python 學習與作品集練習。
+
